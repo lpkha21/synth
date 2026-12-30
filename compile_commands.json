@@ -1,0 +1,98 @@
+[
+  {
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-O2",
+      "-c",
+      "-o",
+      "build/filter.o",
+      "src/filter.c"
+    ],
+    "directory": "/home/luka/synth",
+    "file": "/home/luka/synth/src/filter.c",
+    "output": "/home/luka/synth/build/filter.o"
+  },
+  {
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-O2",
+      "-c",
+      "-o",
+      "build/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/luka/synth",
+    "file": "/home/luka/synth/src/main.c",
+    "output": "/home/luka/synth/build/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-O2",
+      "-c",
+      "-o",
+      "build/miniaudio.o",
+      "src/miniaudio.c"
+    ],
+    "directory": "/home/luka/synth",
+    "file": "/home/luka/synth/src/miniaudio.c",
+    "output": "/home/luka/synth/build/miniaudio.o"
+  },
+  {
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-O2",
+      "-c",
+      "-o",
+      "build/mixer.o",
+      "src/mixer.c"
+    ],
+    "directory": "/home/luka/synth",
+    "file": "/home/luka/synth/src/mixer.c",
+    "output": "/home/luka/synth/build/mixer.o"
+  },
+  {
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-O2",
+      "-c",
+      "-o",
+      "build/oscillator.o",
+      "src/oscillator.c"
+    ],
+    "directory": "/home/luka/synth",
+    "file": "/home/luka/synth/src/oscillator.c",
+    "output": "/home/luka/synth/build/oscillator.o"
+  },
+  {
+    "arguments": [
+      "/usr/lib64/ccache/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-O2",
+      "-c",
+      "-o",
+      "build/synth.o",
+      "src/synth.c"
+    ],
+    "directory": "/home/luka/synth",
+    "file": "/home/luka/synth/src/synth.c",
+    "output": "/home/luka/synth/build/synth.o"
+  }
+]
